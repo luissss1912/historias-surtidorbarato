@@ -1190,6 +1190,12 @@
     "E"
    ]
   },
+  "2026-11-23": {
+   "media95": 1.53945,
+   "mediaDiesel": 1.77288,
+   "media98": 1.73332,
+   "origen": "ministerio-historico"
+  },
   "2026-11-24": {
    "media95": 1.52907,
    "mediaDiesel": 1.76334,
@@ -1288,6 +1294,30 @@
     "B-46",
     "B-41",
     "C-01"
+   ]
+  },
+  "2026-11-29": {
+   "media95": 1.49225,
+   "mediaDiesel": 1.72403,
+   "media98": 1.6886,
+   "origen": "web",
+   "barata": {
+    "rotulo": "Plenergy",
+    "municipio": "Vinaròs",
+    "provincia": "Castellón",
+    "precio": 1.169,
+    "id": 3489
+   },
+   "rotatoria": "33",
+   "estado": "generado",
+   "generadas": [
+    "A",
+    "B-28",
+    "B-08",
+    "B-46",
+    "B-41",
+    "C-33",
+    "E"
    ]
   }
  }
