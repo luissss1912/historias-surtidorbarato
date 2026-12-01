@@ -1342,6 +1342,29 @@
     "B-41",
     "C-05"
    ]
+  },
+  "2026-12-01": {
+   "media95": 1.48228,
+   "mediaDiesel": 1.71379,
+   "media98": 1.67889,
+   "origen": "web",
+   "barata": {
+    "rotulo": "Tamoil",
+    "municipio": "L'Hospitalet de Llobregat",
+    "provincia": "Barcelona",
+    "precio": 1.159,
+    "id": 3026
+   },
+   "rotatoria": "06",
+   "estado": "generado",
+   "generadas": [
+    "A",
+    "B-28",
+    "B-08",
+    "B-46",
+    "B-41",
+    "C-06"
+   ]
   }
  }
 }
